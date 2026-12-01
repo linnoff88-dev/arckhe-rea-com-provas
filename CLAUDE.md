@@ -7,7 +7,7 @@ Kit aberto: 4 regras + 3 construções (prompts/) + conferidor de provas (`confe
 - Repo público `linnoff88-dev/rea-com-provas`; autor dos commits `linnoff88-dev <linnoff88-dev@gmail.com>`.
 - Projeto sem fonte: nêo citar material de referência, autor ou comunidade de origem; nos
   prompts os apps estudados sêo genéricos ("[app open source de agentes]").
-- Instalaçêo do REA/harness nêo se repete aqui: link para https://linnoff88-dev.github.io/arckhe-/guia/.
+- Instalaçêo do REA/harness nêo se repete aqui: link para https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/.
 - Comandos do REA só os que existem na documentaçêo dele (conferidos na 6.4.0:
   `analyze-javascript-application`, `list-browser-targets`, `inspect-web-page`,
   `capture-web-screenshot`). Nêo inventar comando.

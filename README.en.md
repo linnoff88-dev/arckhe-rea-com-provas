@@ -1,6 +1,6 @@
 # REA with proof
 
-[![Rebuild with proof](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Rebuild with proof](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/en/**
 
 > [!WARNING]
 > **Security and license.** Use this only with **software you own** or **open-source software whose license allows studying it** (MIT, Apache-2.0, BSD, GPL, MPL…). Studying is not copying: your version is written from scratch, with your name, your text, and your visual design. Run the agent in a separate folder, without passwords, keys, or customer data. Details in [REGRAS.md (in Portuguese)](REGRAS.md).
@@ -56,8 +56,8 @@ Who does what: 🧠 you (with the agent open) · ⚙️ script · 🤖 AI agent 
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | Download the kit and run the tests | `cd ~ && git clone https://github.com/linnoff88-dev/rea-com-provas.git && cd rea-com-provas && python3 -m unittest discover tests` | ⚙️ |
-| 2 | (Optional) Install REA + harness | guide https://linnoff88-dev.github.io/arckhe-/guia/ | 🧠 |
+| 1 | Download the kit and run the tests | `cd ~ && git clone https://github.com/linnoff88-dev/arckhe-rea-com-provas.git && cd rea-com-provas && python3 -m unittest discover tests` | ⚙️ |
+| 2 | (Optional) Install REA + harness | guide https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/ | 🧠 |
 | 3 | Choose the target and check the license | `cat ~/estudo/app/LICENSE` | 🧠 |
 | 4 | Fill in the design brief | `cp brief/MODELO-brief-design.md ~/estudo/brief.md` | 🧠 |
 | 5 | Paste a build prompt from `prompts/` into the agent (phase 1: study) | `cd ~/estudo && claude` (or `codex`) | 🧠 → 🤖 |
@@ -87,8 +87,8 @@ No internet required. They cover: missing "O que NêO deu para provar" section, 
 
 ## See also
 
-- [What is REA](https://linnoff88-dev.github.io/arckhe-/guia/) — the reverse-engineering tool behind it all.
-- [REA sem travas](https://linnoff88-dev.github.io/arckhe-/guia/) — install an open model + harness + REA on your computer.
+- [What is REA](https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/) — the reverse-engineering tool behind it all.
+- [REA sem travas](https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/) — install an open model + harness + REA on your computer.
 
 ## License
 

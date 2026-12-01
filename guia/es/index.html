@@ -1,33 +1,34 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>REA con pruebas — rehaga una app sin que la IA adivine</title>
 <meta name="description" content="Kit abierto: 4 reglas, 3 proyectos listos (panel de agentes, reactor de leads, sitio rehecho) y un verificador que reprueba el archivo de pruebas cuando la IA no muestra de dónde sacó la conclusión.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --bad:#F0918A; --ok:#7CE0C6; --warnbg:rgba(250,204,21,.07);
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bad:#F0918A; --ok:#6C67BD; --warnbg:rgba(250,204,21,.07);
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --bad:#A83426; --ok:#0E6B55; --warnbg:#FEF9C3;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bad:#A83426; --ok:#0E6B55; --warnbg:#6C67BD;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light .btn{background:#FACC15}
+  body.light .btn{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -54,7 +55,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1080px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -85,11 +86,11 @@
   .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
   .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0;white-space:pre}
-  pre .c{color:#8a8a98} pre .k{color:#f0c070} pre .s{color:#9ece6a} pre .bad{color:#F0918A} pre .ok{color:#7CE0C6}
+  pre .c{color:#8a8a98} pre .k{color:#aa85b1} pre .s{color:#9ece6a} pre .bad{color:#F0918A} pre .ok{color:#6C67BD}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -97,7 +98,7 @@
   .ex figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
   .ex figure img{width:100%;height:auto;display:block}
   .ex figcaption{padding:12px 14px;font-size:.9rem;color:var(--mut);background:var(--card)}
-  .warn{background:var(--warnbg);border:1px solid var(--line);border-left:4px solid #EAB308;border-radius:14px;padding:20px 22px}
+  .warn{background:var(--warnbg);border:1px solid var(--line);border-left:4px solid #6C67BD;border-radius:14px;padding:20px 22px}
   .warn h3{font-size:1.1rem;margin-bottom:.5em}
   .warn ul{margin:.3em 0 0;padding-left:1.1em}
   .warn li{margin:.3em 0}
@@ -131,7 +132,7 @@
     <a class="sec" href="#rodada">Prueba real</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/rea-com-provas" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-rea-com-provas" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -144,10 +145,10 @@
       <p class="lead">Cuatro reglas, tres pedidos listos y un verificador que reprueba al agente cuando adivina.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar el paso a paso</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/rea-com-provas" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-rea-com-provas" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Rehaga con pruebas: lupa dorada sobre documentos con sello de aprobado"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Rehaga con pruebas: lupa dorada sobre documentos con sello de aprobado"></figure>
   </div>
 </header>
 
@@ -181,7 +182,7 @@
   <span class="chip">Qué es</span>
   <h2>Pedir pruebas cambia lo que entrega el agente</h2>
   <p class="sub">Sin pruebas, el agente escribe un párrafo convincente. Con pruebas, cada frase señala un archivo y una línea que usted puede abrir.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Las piezas del kit: 4 reglas, provas.md, verificador, panel de agentes, reactor de leads y sitio rehecho" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Las piezas del kit: 4 reglas, provas.md, verificador, panel de agentes, reactor de leads y sitio rehecho" loading="lazy" style="width:100%;display:block"></figure>
   <div class="cmp">
     <div class="card">
       <span class="tag bad">✗ Sin pruebas</span>
@@ -279,7 +280,7 @@ Avisos (nêo reprova, mas melhore):
   <div class="grid g3">
     <div class="card"><h3>Python 3.8 o posterior</h3><p>Para el verificador y las pruebas. Comprueba:</p><pre>python3 --version</pre></div>
     <div class="card"><h3>Un agente de IA en la terminal</h3><p>Claude Code, Codex o el harness dsh (un agente de código que funciona en tu computadora). Cualquiera que lea archivos y ejecute comandos en la carpeta.</p></div>
-    <div class="card"><h3>REA (opcional)</h3><p>La instalación del REA, del harness y de un modelo abierto está en otra guía, paso a paso:</p><p style="margin-top:.6em"><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">REA sin bloqueos — guía de instalación →</a></p></div>
+    <div class="card"><h3>REA (opcional)</h3><p>La instalación del REA, del harness y de un modelo abierto está en otra guía, paso a paso:</p><p style="margin-top:.6em"><a href="https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/" target="_blank" rel="noopener">REA sin bloqueos — guía de instalación →</a></p></div>
   </div>
 </div></section>
 
@@ -292,7 +293,7 @@ Avisos (nêo reprova, mas melhore):
     <h3>Descarga el kit</h3>
     <p>Clona el repositorio en tu carpeta personal y verifica que el verificador funcione. Los siguientes pasos usan esa ruta.</p>
 <pre><span class="k">cd ~</span>   <span class="c"># el kit queda en tu carpeta personal: ~/rea-com-provas</span>
-<span class="k">git clone https://github.com/linnoff88-dev/rea-com-provas.git</span>
+<span class="k">git clone https://github.com/linnoff88-dev/arckhe-rea-com-provas.git</span>
 <span class="k">cd rea-com-provas</span>
 <span class="k">python3 -m unittest discover tests</span>   <span class="c"># debe terminar con OK</span></pre>
   </div></div>
@@ -345,7 +346,7 @@ Avisos (nêo reprova, mas melhore):
   </div>
   <div class="ex">
     <figure><img src="../assets/rodada-site-original-1440.jpg" alt="Sitio ARCKHÉ AI tal como estaba el 08/11/2026" loading="lazy"><figcaption>Antes: el sitio publicado el 08/11/2026.</figcaption></figure>
-    <figure><img src="../assets/rodada-versao-nova-1440.jpg" alt="Versión premium hecha con la construcción C siguiendo el brief de diseño" loading="lazy"><figcaption>Después: la versión de la fase 2, con el brief del estándar ARCKHÉ (fondo #0c0c10, amarillo #FACC15, Sora).</figcaption></figure>
+    <figure><img src="../assets/rodada-versao-nova-1440.jpg" alt="Versión premium hecha con la construcción C siguiendo el brief de diseño" loading="lazy"><figcaption>Después: la versión de la fase 2, con el brief del estándar ARCKHÉ (fondo #0a0a14, amarillo #6C67BD, Sora).</figcaption></figure>
   </div>
   <p class="mut" style="font-size:.92rem;margin-top:16px">Lo que el propio agente señaló como límite: las fuentes y los colores del sitio original están en un CSS que no se guardó (solo se guardó el HTML), y no pudo abrir el navegador para probar el celular (lo comprobamos después). Archivos de la ronda en el repositorio: <a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/tree/main/exemplos/rodada-real" target="_blank" rel="noopener">exemplos/rodada-real (en portugués)</a> (pedido usado, provas.md, HTML guardado y versión nueva).</p>
   <div class="ex" style="margin-top:18px">
@@ -373,9 +374,9 @@ Avisos (nêo reprova, mas melhore):
   <div class="wrap">
     <div class="pill">Python 3 · stdlib</div><div class="pill">Claude Code · Codex · dsh</div><div class="pill">REA (opcional)</div><div class="pill">Licencia MIT</div>
     <p style="margin-top:18px">REA con pruebas · kit abierto y gratuito ·
-      <a href="https://github.com/linnoff88-dev/rea-com-provas">github.com/linnoff88-dev/rea-com-provas</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas">github.com/linnoff88-dev/arckhe-rea-com-provas</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
-    <p style="margin-top:6px">Mira también: <a href="https://linnoff88-dev.github.io/arckhe-/guia/">qué es el REA</a> · <a href="https://linnoff88-dev.github.io/arckhe-/guia/">REA sin trabas (instalación)</a></p>
+    <p style="margin-top:6px">Mira también: <a href="https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/">qué es el REA</a> · <a href="https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/">REA sin trabas (instalación)</a></p>
   </div>
 </footer>
 

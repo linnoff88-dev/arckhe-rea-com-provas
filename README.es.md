@@ -1,6 +1,6 @@
 # REA con pruebas
 
-[![Reconstruya con pruebas](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Reconstruya con pruebas](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/es/**
 
 > [!WARNING]
 > **Seguridad y licencia.** Úsalo solo con **software propio** o **de código abierto cuya licencia permita
@@ -61,8 +61,8 @@ Quién participa: 🧠 tú (con el agente abierto) · ⚙️ script · 🤖 agen
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit y ejecutar las pruebas | `cd ~ && git clone https://github.com/linnoff88-dev/rea-com-provas.git && cd rea-com-provas && python3 -m unittest discover tests` | ⚙️ |
-| 2 | (Opcional) Instalar REA + harness | guía https://linnoff88-dev.github.io/arckhe-/guia/ | 🧠 |
+| 1 | Descargar el kit y ejecutar las pruebas | `cd ~ && git clone https://github.com/linnoff88-dev/arckhe-rea-com-provas.git && cd rea-com-provas && python3 -m unittest discover tests` | ⚙️ |
+| 2 | (Opcional) Instalar REA + harness | guía https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/ | 🧠 |
 | 3 | Elegir el objetivo y revisar la licencia | `cat ~/estudo/app/LICENSE` | 🧠 |
 | 4 | Completar el brief de diseño | `cp brief/MODELO-brief-design.md ~/estudo/brief.md` | 🧠 |
 | 5 | Pegar una construcción de `prompts/` en el agente (fase 1: estudiar) | `cd ~/estudo && claude` (o `codex`) | 🧠 → 🤖 |
@@ -94,8 +94,8 @@ los dos ejemplos ejecutados desde la línea de comandos.
 
 ## Ver también
 
-- [Qué es el REA](https://linnoff88-dev.github.io/arckhe-/guia/) — la herramienta de ingeniería inversa que está detrás de todo.
-- [REA sin trabas](https://linnoff88-dev.github.io/arckhe-/guia/) — instalar un modelo abierto + harness + REA en tu computadora.
+- [Qué es el REA](https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/) — la herramienta de ingeniería inversa que está detrás de todo.
+- [REA sin trabas](https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/) — instalar un modelo abierto + harness + REA en tu computadora.
 
 ## Licencia
 

@@ -43,8 +43,8 @@
 - Parece com: sala de controle à noite com luz quente · Nêo parece com: painel infantil colorido
 
 ### 2. Cores
-- Fundo: `#0c0c10` · Fundo de cartêo: `#16161e` · Borda: `#272730`
-- Texto: `#e9e9ee` · Texto secundário: `#9a9aa6`
+- Fundo: `#0a0a14` · Fundo de cartêo: `#1a1a2e` · Borda: `#26263a`
+- Texto: `#e8e6e0` · Texto secundário: `#9a97a8`
 - Cor de destaque: amarelo `#FACC15` — botêo principal (letra `#1a1206`), número importante, agente ativo
 - Estados com rótulo: ok `#7CE0C6` "pronto" · atençêo `#F2B45C` "esperando" · erro `#F0918A` "falhou"
 
@@ -59,7 +59,7 @@
 
 ### 5. Densidade e forma
 - Densidade média · 3 cartões por linha no computador, 1 no celular
-- Cantos 14 px nos cartões, 10 px nos botões · sem sombra: borda de 1 px `#272730`
+- Cantos 14 px nos cartões, 10 px nos botões · sem sombra: borda de 1 px `#26263a`
 - Celular (390 px): caixa de comando fixa embaixo, sem rolagem para o lado
 
 ### 6. Proibido
