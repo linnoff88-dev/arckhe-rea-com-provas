@@ -173,7 +173,7 @@
       <li>GPL/AGPL license: if you reuse any code, follow its terms. If in doubt, take only the idea.</li>
       <li>Run the agent in a separate folder, without passwords, keys, or customer data. The kit only reads and writes files in the work folder; nothing is sent, deleted, or published on its own.</li>
     </ul>
-    <p class="mut" style="margin:.8em 0 0;font-size:.92rem">The kit is MIT licensed. Full text of the rules: <a href="https://github.com/linnoff88-dev/rea-com-provas/blob/main/REGRAS.md" target="_blank" rel="noopener">REGRAS.md (in Portuguese)</a>.</p>
+    <p class="mut" style="margin:.8em 0 0;font-size:.92rem">The kit is MIT licensed. Full text of the rules: <a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/blob/main/REGRAS.md" target="_blank" rel="noopener">REGRAS.md (in Portuguese)</a>.</p>
   </div>
 </div></section>
 
@@ -234,13 +234,13 @@
   <div class="grid g3">
     <div class="card"><h3>🧩 A · Agent dashboard</h3><p>Studies how an open source app shows several agents side by side, then builds a dashboard with 6 live agents for a business.</p>
       <ul><li>Example: dental clinic — lead generation, inbox, SEO, scheduling, support, reports</li><li>Each card says what the agent does and its status (with a label, not just color)</li><li>Command box that sends the task to the right agent</li></ul>
-      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/rea-com-provas/blob/main/prompts/a-painel-de-agentes.md" target="_blank" rel="noopener">prompts/a-painel-de-agentes.md (in Portuguese)</a></p></div>
+      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/blob/main/prompts/a-painel-de-agentes.md" target="_blank" rel="noopener">prompts/a-painel-de-agentes.md (in Portuguese)</a></p></div>
     <div class="card"><h3>⚡ B · Lead reactor</h3><p>Studies how an open source app splits a request into tasks for worker agents, then builds the lead workflow.</p>
       <ul><li>Lead comes in → qualify → reply → schedule → follow up (4 lanes)</li><li>A lead that doesn’t qualify exits with the reason written down</li><li>Celebrate on screen when the lead schedules</li></ul>
-      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/rea-com-provas/blob/main/prompts/b-reator-de-leads.md" target="_blank" rel="noopener">prompts/b-reator-de-leads.md (in Portuguese)</a></p></div>
+      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/blob/main/prompts/b-reator-de-leads.md" target="_blank" rel="noopener">prompts/b-reator-de-leads.md (in Portuguese)</a></p></div>
     <div class="card"><h3>🌐 C · Rebuilt website</h3><p>Maps YOUR site (sections, fonts, scripts, buttons) and rebuilds it as a premium version in your own words.</p>
       <ul><li>Way 1: save the page with <code>curl</code>, without installing anything</li><li>Way 2: REA looks at the page open in a local Chrome browser</li><li>Same buttons and destinations; no made-up prices or promises</li></ul>
-      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/rea-com-provas/blob/main/prompts/c-site-refeito.md" target="_blank" rel="noopener">prompts/c-site-refeito.md (in Portuguese)</a></p></div>
+      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/blob/main/prompts/c-site-refeito.md" target="_blank" rel="noopener">prompts/c-site-refeito.md (in Portuguese)</a></p></div>
   </div>
 </div></section>
 
@@ -320,8 +320,8 @@ Avisos (nêo reprova, mas melhore):
   <div class="step"><div class="b">5</div><div>
     <h3>Check provas.md</h3>
     <p>The request itself tells the agent to run the checker. Run it yourself too: this is your "ask for proof" step.</p>
-<pre><span class="k">python3 ~/rea-com-provas/confere_provas.py provas.md</span>
-<span class="k">python3 ~/rea-com-provas/confere_provas.py provas.md --json</span>   <span class="c"># same result in JSON</span></pre>
+<pre><span class="k">python3 ~/arckhe-rea-com-provas/confere_provas.py provas.md</span>
+<span class="k">python3 ~/arckhe-rea-com-provas/confere_provas.py provas.md --json</span>   <span class="c"># same result in JSON</span></pre>
     <p>REPROVADO? Paste the "O que falta" list back into the agent and ask it to fix the issues. Open 2 or 3 proofs in the editor and check whether the text is really on that line: the checker checks the format; you check the content.</p>
   </div></div>
 
@@ -347,7 +347,7 @@ Avisos (nêo reprova, mas melhore):
     <figure><img src="../assets/rodada-site-original-1440.jpg" alt="The ARCKHÉ AI website as it looked on 11/08/2026" loading="lazy"><figcaption>Before: the live website on 11/08/2026.</figcaption></figure>
     <figure><img src="../assets/rodada-versao-nova-1440.jpg" alt="Premium version made by build C following the design brief" loading="lazy"><figcaption>After: the phase 2 version, following the ARCKHÉ style brief (background #0c0c10, yellow #FACC15, Sora).</figcaption></figure>
   </div>
-  <p class="mut" style="font-size:.92rem;margin-top:16px">What the agent itself listed as a limitation: the original website's fonts and colors are in a CSS file that was not saved (only the HTML), and it couldn't open a browser to test the mobile layout (we checked afterward). Files from this run in the repository: <a href="https://github.com/linnoff88-dev/rea-com-provas/tree/main/exemplos/rodada-real" target="_blank" rel="noopener">exemplos/rodada-real (in Portuguese)</a> (request used, provas.md, saved HTML, and new version).</p>
+  <p class="mut" style="font-size:.92rem;margin-top:16px">What the agent itself listed as a limitation: the original website's fonts and colors are in a CSS file that was not saved (only the HTML), and it couldn't open a browser to test the mobile layout (we checked afterward). Files from this run in the repository: <a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/tree/main/exemplos/rodada-real" target="_blank" rel="noopener">exemplos/rodada-real (in Portuguese)</a> (request used, provas.md, saved HTML, and new version).</p>
   <div class="ex" style="margin-top:18px">
     <figure><img src="../assets/conferidor-reprovado.jpg" alt="Reviewer rejects the example without proof" loading="lazy"><figcaption>exemplos/provas-ruim.md: NOTA 0/10 — REPROVADO.</figcaption></figure>
     <figure><img src="../assets/conferidor-aprovado.jpg" alt="Reviewer approves the example with proof" loading="lazy"><figcaption>exemplos/provas-boa.md: NOTA 10/10 — APROVADO.</figcaption></figure>

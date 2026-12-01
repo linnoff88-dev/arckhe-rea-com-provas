@@ -1,8 +1,8 @@
 ï»¿# REA com provas
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -72,7 +72,7 @@ Quem faz: ê°Å¸Â§Â  vocêÂª (com o agente aberto) êÂ· ê¢Å¡â
 | 3 | Escolher o alvo e conferir a licenêÂ§a | `cat ~/estudo/app/LICENSE` | ê°Å¸Â§Â  |
 | 4 | Preencher o brief de design | `cp brief/MODELO-brief-design.md ~/estudo/brief.md` | ê°Å¸Â§Â  |
 | 5 | Colar uma construêÂ§êÂ£o de `prompts/` no agente (fase 1: estudar) | `cd ~/estudo && claude` (ou `codex`) | ê°Å¸Â§Â  ê¢â â ê°Å¸Â¤â |
-| 6 | Agente entrega o `provas.md` e roda o conferidor atêÂ© APROVADO | `python3 ~/rea-com-provas/confere_provas.py provas.md` | ê°Å¸Â¤â + ê¢Å¡â¢ê¯Â¸Â |
+| 6 | Agente entrega o `provas.md` e roda o conferidor atêÂ© APROVADO | `python3 ~/arckhe-rea-com-provas/confere_provas.py provas.md` | ê°Å¸Â¤â + ê¢Å¡â¢ê¯Â¸Â |
 | 7 | Conferir 2 ou 3 provas êÂ  mêÂ£o e liberar | escrever `pode construir` | ê°Å¸Â§Â  |
 | 8 | Agente constrêÂ³i a sua versêÂ£o (fase 2) | ê¢â¬â | ê°Å¸Â¤â |
 | 9 | Abrir, testar e pedir ajustes | abrir o `index.html` gerado | ê°Å¸Â§Â  |
@@ -110,6 +110,6 @@ MIT. ConteêÂºdo aberto e gratuito do [ARCKHÉ AI](https://ARCKHÉ AI).
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

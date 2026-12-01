@@ -50,14 +50,14 @@
 
 - Prova: `site-linhas.html:173-339`
 - Trecho: `Últimas Novidades` · `Últimas Atualizações de Cursos` · `Últimas Atualizações de Projetos` · `Últimas Atualizações de Vídeos`
-- Detalhe: cada lista mostra 5 itens no HTML (data, selo, título). Novidades sêo botões que expandem (180, `aria-expanded="false"`); cursos vêo para `linnoff88-dev.github.io/arckhe-*-v72/` (227-255); projetos para `linnoff88-dev.github.io/arckhe-<repo>/guia/` (265-298); vídeos para `youtube.com/watch?v=...` (308-336).
+- Detalhe: cada lista mostra 5 itens no HTML (data, selo, título). Novidades sêo botões que expandem (180, `aria-expanded="false"`); cursos vêo para `https://linnoff88-dev.github.io/arckhe-*-v72/` (227-255); projetos para `https://linnoff88-dev.github.io/arckhe-<repo>/guia/` (265-298); vídeos para `youtube.com/watch?v=...` (308-336).
 - Confiança: alta
 
 ### C7. Bloco de eventos/áreas: 34 cartões-imagem, a maioria com uma grade de atalhos
 
 - Prova: `site-linhas.html:342-1021`
 - Trecho: `<section id="evento-lance-sua-startup"` … `<section id="evento-destaque"`
-- Ordem (id → destino principal): lance-sua-startup → eventos.ARCKHÉ.pro/lance-sua-startup/ (344); negocios-com-ia (369); ia-na-pratica (394); profissoes-virais (419); eleicoes2026 → eleicoes.ARCKHÉ AI/analise.html (444); auditoria-seguranca → linnoff88-dev.github.io/arckhe-/guia/ (473); mostratec (480, 10 atalhos); ARCKHÉ-gov (529); loop-r-engenharia (554); do-chat-ao-agente (579); robot (604); rea (629); jarvis (654); videos (679); consultoria-ia (704, 6 atalhos); mods (737); skills (762); atendimento (787); ARCKHÉseo (812); raio-x-margem (841); execucao-longa (866); codex-claude (891); rsi (916); guia-claude-opus55 → linnoff88-dev.github.io/arckhe-/guia/ (923); oswork (930); jev (937); gestao-agentes-2027 → eventos.ARCKHÉ.pro/gestao-ia/ (944); ia-cultivada (951); claude-codex (958); agi-chegou → eventos.ARCKHÉ.pro/agi-ready/ (983); content2video (990); webmcp (997); musicavideo (1004); destaque → eventos.ARCKHÉ.pro/ARCKHÉccbot.html (1014).
+- Ordem (id → destino principal): lance-sua-startup → eventos.ARCKHÉ.pro/lance-sua-startup/ (344); negocios-com-ia (369); ia-na-pratica (394); profissoes-virais (419); eleicoes2026 → eleicoes.ARCKHÉ AI/analise.html (444); auditoria-seguranca → https://linnoff88-dev.github.io/arckhe-/guia/ (473); mostratec (480, 10 atalhos); ARCKHÉ-gov (529); loop-r-engenharia (554); do-chat-ao-agente (579); robot (604); rea (629); jarvis (654); videos (679); consultoria-ia (704, 6 atalhos); mods (737); skills (762); atendimento (787); ARCKHÉseo (812); raio-x-margem (841); execucao-longa (866); codex-claude (891); rsi (916); guia-claude-opus55 → https://linnoff88-dev.github.io/arckhe-/guia/ (923); oswork (930); jev (937); gestao-agentes-2027 → eventos.ARCKHÉ.pro/gestao-ia/ (944); ia-cultivada (951); claude-codex (958); agi-chegou → eventos.ARCKHÉ.pro/agi-ready/ (983); content2video (990); webmcp (997); musicavideo (1004); destaque → eventos.ARCKHÉ.pro/ARCKHÉccbot.html (1014).
 - Confiança: alta
 
 ### C8. Os únicos botões de texto do bloco de eventos
@@ -92,7 +92,7 @@
 
 - Prova: `site-linhas.html:1171-1212`
 - Trecho: `Descubra como usar IA para evoluir na sua profissêo`
-- Destinos: Agentes Hub → eventos.ARCKHÉ.pro/agentes-hub-v.html (1173); imagem de topo + 4 perfis (Operacional, Empreendedor, Liberal, Gestor) → linnoff88-dev.github.io/arckhe-/ (1181-1195); banner → https://ARCKHÉ.pro (1203); imagem `ARCKHÉc2.jpg` sem link (1210).
+- Destinos: Agentes Hub → eventos.ARCKHÉ.pro/agentes-hub-v.html (1173); imagem de topo + 4 perfis (Operacional, Empreendedor, Liberal, Gestor) → https://linnoff88-dev.github.io/arckhe-/ (1181-1195); banner → https://ARCKHÉ.pro (1203); imagem `ARCKHÉc2.jpg` sem link (1210).
 - Confiança: alta
 
 ### C13. Trilhas do ARCKHÉ.PRO (29 títulos, sem link próprio) + um botêo

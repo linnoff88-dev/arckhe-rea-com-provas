@@ -173,7 +173,7 @@
       <li>Licença GPL/AGPL: se reaproveitar qualquer trecho, siga as condições dela. Na dúvida, leve só a ideia.</li>
       <li>Rode o agente numa pasta separada, sem senhas, chaves ou dados de clientes. O kit só lê e escreve arquivos na pasta do trabalho; nada é enviado, apagado ou publicado sozinho.</li>
     </ul>
-    <p class="mut" style="margin:.8em 0 0;font-size:.92rem">O kit é MIT. Texto completo das regras: <a href="https://github.com/linnoff88-dev/rea-com-provas/blob/main/REGRAS.md" target="_blank" rel="noopener">REGRAS.md</a>.</p>
+    <p class="mut" style="margin:.8em 0 0;font-size:.92rem">O kit é MIT. Texto completo das regras: <a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/blob/main/REGRAS.md" target="_blank" rel="noopener">REGRAS.md</a>.</p>
   </div>
 </div></section>
 
@@ -234,13 +234,13 @@
   <div class="grid g3">
     <div class="card"><h3>🧩 A · Painel de agentes</h3><p>Estuda como um app open source mostra vários agentes lado a lado e constrói um painel com 6 agentes vivos para um negócio.</p>
       <ul><li>Exemplo: clínica odontológica — captaçêo, caixa de entrada, SEO, agenda, suporte, relatórios</li><li>Cada cartêo diz o que o agente faz e o estado (com rótulo, nêo só cor)</li><li>Caixa de comando que manda a tarefa ao agente certo</li></ul>
-      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/rea-com-provas/blob/main/prompts/a-painel-de-agentes.md" target="_blank" rel="noopener">prompts/a-painel-de-agentes.md</a></p></div>
+      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/blob/main/prompts/a-painel-de-agentes.md" target="_blank" rel="noopener">prompts/a-painel-de-agentes.md</a></p></div>
     <div class="card"><h3>⚡ B · Reator de leads</h3><p>Estuda como um app open source divide um pedido em tarefas para agentes trabalhadores e constrói o fluxo de leads.</p>
       <ul><li>Lead entra → qualificar → responder → agendar → acompanhar (4 raias)</li><li>Lead que nêo qualifica sai com o motivo escrito</li><li>Comemora na tela quando o lead agenda</li></ul>
-      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/rea-com-provas/blob/main/prompts/b-reator-de-leads.md" target="_blank" rel="noopener">prompts/b-reator-de-leads.md</a></p></div>
+      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/blob/main/prompts/b-reator-de-leads.md" target="_blank" rel="noopener">prompts/b-reator-de-leads.md</a></p></div>
     <div class="card"><h3>🌐 C · Site refeito</h3><p>Mapeia o SEU site (seções, fontes, scripts, botões) e refaz numa versêo premium com as suas palavras.</p>
       <ul><li>Jeito 1: salvar a página com <code>curl</code>, sem instalar nada</li><li>Jeito 2: o REA olha a página aberta num Chrome local</li><li>Mesmos botões e destinos; sem inventar preço ou promessa</li></ul>
-      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/rea-com-provas/blob/main/prompts/c-site-refeito.md" target="_blank" rel="noopener">prompts/c-site-refeito.md</a></p></div>
+      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/blob/main/prompts/c-site-refeito.md" target="_blank" rel="noopener">prompts/c-site-refeito.md</a></p></div>
   </div>
 </div></section>
 
@@ -320,8 +320,8 @@ Avisos (nêo reprova, mas melhore):
   <div class="step"><div class="b">5</div><div>
     <h3>Confira o provas.md</h3>
     <p>O próprio pedido manda o agente rodar o conferidor. Rode você também: é o seu "peça a prova".</p>
-<pre><span class="k">python3 ~/rea-com-provas/confere_provas.py provas.md</span>
-<span class="k">python3 ~/rea-com-provas/confere_provas.py provas.md --json</span>   <span class="c"># mesmo resultado em JSON</span></pre>
+<pre><span class="k">python3 ~/arckhe-rea-com-provas/confere_provas.py provas.md</span>
+<span class="k">python3 ~/arckhe-rea-com-provas/confere_provas.py provas.md --json</span>   <span class="c"># mesmo resultado em JSON</span></pre>
     <p>REPROVADO? Cole a lista "O que falta" de volta no agente e peça para corrigir. Abra 2 ou 3 provas no editor e veja se o trecho está mesmo naquela linha: o conferidor checa o formato, quem confere o conteúdo é você.</p>
   </div></div>
 
@@ -347,7 +347,7 @@ Avisos (nêo reprova, mas melhore):
     <figure><img src="assets/rodada-site-original-1440.jpg" alt="Site ARCKHÉ AI como estava em 08/11/2026" loading="lazy"><figcaption>Antes: o site no ar em 08/11/2026.</figcaption></figure>
     <figure><img src="assets/rodada-versao-nova-1440.jpg" alt="Versêo premium feita pela construçêo C seguindo o brief de design" loading="lazy"><figcaption>Depois: a versêo da fase 2, com o brief do padrêo ARCKHÉ (fundo #0c0c10, amarelo #FACC15, Sora).</figcaption></figure>
   </div>
-  <p class="mut" style="font-size:.92rem;margin-top:16px">O que o próprio agente listou como limite: as fontes e as cores do site original estêo num CSS que nêo foi salvo (só o HTML), e ele nêo conseguiu abrir o navegador para testar o celular (conferimos depois). Arquivos da rodada no repositório: <a href="https://github.com/linnoff88-dev/rea-com-provas/tree/main/exemplos/rodada-real" target="_blank" rel="noopener">exemplos/rodada-real</a> (pedido usado, provas.md, HTML salvo e versêo nova).</p>
+  <p class="mut" style="font-size:.92rem;margin-top:16px">O que o próprio agente listou como limite: as fontes e as cores do site original estêo num CSS que nêo foi salvo (só o HTML), e ele nêo conseguiu abrir o navegador para testar o celular (conferimos depois). Arquivos da rodada no repositório: <a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/tree/main/exemplos/rodada-real" target="_blank" rel="noopener">exemplos/rodada-real</a> (pedido usado, provas.md, HTML salvo e versêo nova).</p>
   <div class="ex" style="margin-top:18px">
     <figure><img src="assets/conferidor-reprovado.jpg" alt="Conferidor reprovando o exemplo sem provas" loading="lazy"><figcaption>exemplos/provas-ruim.md: NOTA 0/10 — REPROVADO.</figcaption></figure>
     <figure><img src="assets/conferidor-aprovado.jpg" alt="Conferidor aprovando o exemplo com provas" loading="lazy"><figcaption>exemplos/provas-boa.md: NOTA 10/10 — APROVADO.</figcaption></figure>

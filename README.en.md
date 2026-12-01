@@ -61,7 +61,7 @@ Who does what: 🧠 you (with the agent open) · ⚙️ script · 🤖 AI agent 
 | 3 | Choose the target and check the license | `cat ~/estudo/app/LICENSE` | 🧠 |
 | 4 | Fill in the design brief | `cp brief/MODELO-brief-design.md ~/estudo/brief.md` | 🧠 |
 | 5 | Paste a build prompt from `prompts/` into the agent (phase 1: study) | `cd ~/estudo && claude` (or `codex`) | 🧠 → 🤖 |
-| 6 | The agent delivers `provas.md` and runs the checker until APROVADO | `python3 ~/rea-com-provas/confere_provas.py provas.md` | 🤖 + ⚙️ |
+| 6 | The agent delivers `provas.md` and runs the checker until APROVADO | `python3 ~/arckhe-rea-com-provas/confere_provas.py provas.md` | 🤖 + ⚙️ |
 | 7 | Check 2 or 3 proofs by hand and approve | type `pode construir` | 🧠 |
 | 8 | The agent builds your version (phase 2) | — | 🤖 |
 | 9 | Open, test, and request changes | open the generated `index.html` | 🧠 |

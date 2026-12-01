@@ -173,7 +173,7 @@
       <li>Licencia GPL/AGPL: si reutiliza algún fragmento, siga sus condiciones. Si tiene dudas, quédese solo con la idea.</li>
       <li>Ejecute el agente en una carpeta separada, sin contraseñas, claves ni datos de clientes. El kit solo lee y escribe archivos en la carpeta de trabajo; no envía, borra ni publica nada por su cuenta.</li>
     </ul>
-    <p class="mut" style="margin:.8em 0 0;font-size:.92rem">El kit es MIT. Texto completo de las reglas: <a href="https://github.com/linnoff88-dev/rea-com-provas/blob/main/REGRAS.md" target="_blank" rel="noopener">REGRAS.md (en portugués)</a>.</p>
+    <p class="mut" style="margin:.8em 0 0;font-size:.92rem">El kit es MIT. Texto completo de las reglas: <a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/blob/main/REGRAS.md" target="_blank" rel="noopener">REGRAS.md (en portugués)</a>.</p>
   </div>
 </div></section>
 
@@ -234,13 +234,13 @@
   <div class="grid g3">
     <div class="card"><h3>🧩 A · Panel de agentes</h3><p>Estudia cómo una app de código abierto muestra varios agentes lado a lado y construye un panel con 6 agentes activos para un negocio.</p>
       <ul><li>Ejemplo: clínica dental — captación, bandeja de entrada, SEO, agenda, soporte, informes</li><li>Cada tarjeta indica qué hace el agente y su estado (con una etiqueta, no solo con color)</li><li>Caja de comandos que envía la tarea al agente adecuado</li></ul>
-      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/rea-com-provas/blob/main/prompts/a-painel-de-agentes.md" target="_blank" rel="noopener">prompts/a-painel-de-agentes.md (en portugués)</a></p></div>
+      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/blob/main/prompts/a-painel-de-agentes.md" target="_blank" rel="noopener">prompts/a-painel-de-agentes.md (en portugués)</a></p></div>
     <div class="card"><h3>⚡ B · Reactor de prospectos</h3><p>Estudia cómo una app de código abierto divide un pedido en tareas para agentes que las realizan y construye el flujo de prospectos.</p>
       <ul><li>Llega un prospecto → calificar → responder → agendar → hacer seguimiento (4 carriles)</li><li>El prospecto que no califica sale con el motivo por escrito</li><li>La pantalla celebra cuando el prospecto agenda</li></ul>
-      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/rea-com-provas/blob/main/prompts/b-reator-de-leads.md" target="_blank" rel="noopener">prompts/b-reator-de-leads.md (en portugués)</a></p></div>
+      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/blob/main/prompts/b-reator-de-leads.md" target="_blank" rel="noopener">prompts/b-reator-de-leads.md (en portugués)</a></p></div>
     <div class="card"><h3>🌐 C · Sitio rehecho</h3><p>Mapea tu sitio (secciones, fuentes, scripts, botones) y lo rehace en una versión prémium con tus palabras.</p>
       <ul><li>Forma 1: guarda la página con <code>curl</code>, sin instalar nada</li><li>Forma 2: el REA observa la página abierta en un Chrome local</li><li>Los mismos botones y destinos; sin inventar precios ni promesas</li></ul>
-      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/rea-com-provas/blob/main/prompts/c-site-refeito.md" target="_blank" rel="noopener">prompts/c-site-refeito.md (en portugués)</a></p></div>
+      <p style="margin-top:.8em"><a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/blob/main/prompts/c-site-refeito.md" target="_blank" rel="noopener">prompts/c-site-refeito.md (en portugués)</a></p></div>
   </div>
 </div></section>
 
@@ -320,8 +320,8 @@ Avisos (nêo reprova, mas melhore):
   <div class="step"><div class="b">5</div><div>
     <h3>Revisa el provas.md</h3>
     <p>La propia instrucción le indica al agente que ejecute el verificador. Ejecútalo tú también: es tu «pide la prueba».</p>
-<pre><span class="k">python3 ~/rea-com-provas/confere_provas.py provas.md</span>
-<span class="k">python3 ~/rea-com-provas/confere_provas.py provas.md --json</span>   <span class="c"># mismo resultado en JSON</span></pre>
+<pre><span class="k">python3 ~/arckhe-rea-com-provas/confere_provas.py provas.md</span>
+<span class="k">python3 ~/arckhe-rea-com-provas/confere_provas.py provas.md --json</span>   <span class="c"># mismo resultado en JSON</span></pre>
     <p>¿REPROVADO? Pega la lista «O que falta» de vuelta en el agente y pídele que lo corrija. Abre 2 o 3 pruebas en el editor y comprueba si el fragmento realmente está en esa línea: el verificador revisa el formato; quien comprueba el contenido eres tú.</p>
   </div></div>
 
@@ -347,7 +347,7 @@ Avisos (nêo reprova, mas melhore):
     <figure><img src="../assets/rodada-site-original-1440.jpg" alt="Sitio ARCKHÉ AI tal como estaba el 08/11/2026" loading="lazy"><figcaption>Antes: el sitio publicado el 08/11/2026.</figcaption></figure>
     <figure><img src="../assets/rodada-versao-nova-1440.jpg" alt="Versión premium hecha con la construcción C siguiendo el brief de diseño" loading="lazy"><figcaption>Después: la versión de la fase 2, con el brief del estándar ARCKHÉ (fondo #0c0c10, amarillo #FACC15, Sora).</figcaption></figure>
   </div>
-  <p class="mut" style="font-size:.92rem;margin-top:16px">Lo que el propio agente señaló como límite: las fuentes y los colores del sitio original están en un CSS que no se guardó (solo se guardó el HTML), y no pudo abrir el navegador para probar el celular (lo comprobamos después). Archivos de la ronda en el repositorio: <a href="https://github.com/linnoff88-dev/rea-com-provas/tree/main/exemplos/rodada-real" target="_blank" rel="noopener">exemplos/rodada-real (en portugués)</a> (pedido usado, provas.md, HTML guardado y versión nueva).</p>
+  <p class="mut" style="font-size:.92rem;margin-top:16px">Lo que el propio agente señaló como límite: las fuentes y los colores del sitio original están en un CSS que no se guardó (solo se guardó el HTML), y no pudo abrir el navegador para probar el celular (lo comprobamos después). Archivos de la ronda en el repositorio: <a href="https://github.com/linnoff88-dev/arckhe-rea-com-provas/tree/main/exemplos/rodada-real" target="_blank" rel="noopener">exemplos/rodada-real (en portugués)</a> (pedido usado, provas.md, HTML guardado y versión nueva).</p>
   <div class="ex" style="margin-top:18px">
     <figure><img src="../assets/conferidor-reprovado.jpg" alt="Verificador reprobando el ejemplo sin pruebas" loading="lazy"><figcaption>exemplos/provas-ruim.md: NOTA 0/10 — REPROVADO.</figcaption></figure>
     <figure><img src="../assets/conferidor-aprovado.jpg" alt="Verificador aprobando el ejemplo con pruebas" loading="lazy"><figcaption>exemplos/provas-boa.md: NOTA 10/10 — APROVADO.</figcaption></figure>

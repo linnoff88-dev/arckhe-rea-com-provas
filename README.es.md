@@ -66,7 +66,7 @@ Quién participa: 🧠 tú (con el agente abierto) · ⚙️ script · 🤖 agen
 | 3 | Elegir el objetivo y revisar la licencia | `cat ~/estudo/app/LICENSE` | 🧠 |
 | 4 | Completar el brief de diseño | `cp brief/MODELO-brief-design.md ~/estudo/brief.md` | 🧠 |
 | 5 | Pegar una construcción de `prompts/` en el agente (fase 1: estudiar) | `cd ~/estudo && claude` (o `codex`) | 🧠 → 🤖 |
-| 6 | El agente entrega `provas.md` y ejecuta el verificador hasta obtener APROVADO | `python3 ~/rea-com-provas/confere_provas.py provas.md` | 🤖 + ⚙️ |
+| 6 | El agente entrega `provas.md` y ejecuta el verificador hasta obtener APROVADO | `python3 ~/arckhe-rea-com-provas/confere_provas.py provas.md` | 🤖 + ⚙️ |
 | 7 | Revisar 2 o 3 pruebas manualmente y dar luz verde | escribir `pode construir` | 🧠 |
 | 8 | El agente construye tu versión (fase 2) | — | 🤖 |
 | 9 | Abrir, probar y pedir ajustes | abrir el `index.html` generado | 🧠 |
