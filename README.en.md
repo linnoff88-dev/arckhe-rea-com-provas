@@ -92,4 +92,4 @@ No internet required. They cover: missing "O que NêO deu para provar" section, 
 
 ## License
 
-MIT. Free and open content from [ARCKHÉ AI](https://ARCKHÉ AI).
+MIT. Free and open content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).

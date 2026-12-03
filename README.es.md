@@ -99,4 +99,4 @@ los dos ejemplos ejecutados desde la línea de comandos.
 
 ## Licencia
 
-MIT. Contenido abierto y gratuito de [ARCKHÉ AI](https://ARCKHÉ AI).
+MIT. Contenido abierto y gratuito de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
