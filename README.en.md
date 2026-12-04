@@ -1,6 +1,6 @@
 # REA with proof
 
-[![Rebuild with proof](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/en/)
+[![Rebuild with proof](https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/)](https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
