@@ -41,7 +41,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 | [`exemplos/`](exemplos/) | `provas-boa.md` (aprovada), `provas-ruim.md` (reprovada) e a rodada real |
 | [`tests/`](tests/) | Testes do conferidor, sem internet |
 
-O kit vem configurado com o ARCKHÉ AI como exemplo (brief no padrão ARCKHÉ AI, rodada real no site https://linnoff88-dev.github.io/arckhe-rea-com-provas). Troque os [colchetes] dos prompts e o brief pelo seu negócio.
+O kit vem configurado com o ARCKHÉ AI como exemplo (brief no padrão ARCKHÉ AI, rodada real no site https://linnoff88-dev.github.io/arckhe-rea-com-provas/). Troque os [colchetes] dos prompts e o brief pelo seu negócio.
 
 ## O conferidor
 
@@ -73,7 +73,7 @@ Quem faz: 🧠 você (com o agente aberto) · ⚙️ script · 🤖 agente de IA
 
 ## Teste real (08/11/2026)
 
-A construção C rodou no Claude Code (pela assinatura) com o site https://linnoff88-dev.github.io/arckhe-rea-com-provas no papel de "seu site", jeito 1 (HTML salvo, sem REA), fase 1 e fase 2 de uma vez:
+A construção C rodou no Claude Code (pela assinatura) com o site https://linnoff88-dev.github.io/arckhe-rea-com-provas/ no papel de "seu site", jeito 1 (HTML salvo, sem REA), fase 1 e fase 2 de uma vez:
 
 - **23 conclusões** no `provas.md`, conferidor: **NOTA 10/10 — APROVADO**;
 - **4 de 4** provas abertas à mão (linhas 72, 113, 144 e 161 do HTML salvo) tinham o trecho citado;
@@ -99,4 +99,4 @@ dois exemplos pela linha de comando.
 
 ## Licença
 
-MIT. Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rea-com-provas).
+MIT. Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rea-com-provas/).
